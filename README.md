@@ -1,16 +1,63 @@
-## Hi there 👋
 
-<!--
-**BiaGomes100/BiaGomes100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://i.pinimg.com/1200x/82/84/7a/82847a22a2f7c680ac55348568306281.jpg" width="100%" alt="Banner de programação">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&height=70&lines=Ol%C3%A1!+Eu+sou+a+Bianca+%F0%9F%92%9C;Analista+de+Sistemas+J%C3%BAnior;Desenvolvedora+.NET;Sempre+aprendendo+algo+novo!" />
+
+</div>
+
+---
+
+## 💜 Sobre mim
+
+Sou **Bianca Gomes**, Analista de Sistemas Júnior e formada em Análise e Desenvolvimento de Sistemas.
+
+Atuo com sustentação e evolução de sistemas, principalmente com .NET, sistemas legados, APIs REST e integrações.
+
+Apaixonada por tecnologia, estou sempre aprendendo sobre cloud computing, arquitetura de software e inteligência artificial. 🚀
+
+## 💻 Tecnologias e ferramentas
+
+<div align="center">
+
+<img height="55" src="https://skillicons.dev/icons?i=cs,dotnet,python,java,js,html,css,react" />
+
+<br><br>
+
+<img height="55" src="https://skillicons.dev/icons?i=oracle,postgres,azure,aws,docker,git,github,vscode,visualstudio" />
+
+</div>
+
+**Outras tecnologias:**
+- ASP.NET e .NET Core
+- Azure DevOps e Pipelines
+- AWS
+- Kibana
+- Oracle SQL
+
+## 📫 Vamos nos conectar?
+
+<div align="center">
+
+<a href="mailto:bia44465@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-B57EDC?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/bianca-gomes--/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-9370DB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B57EDC&height=100&section=footer"/>
+
+**Obrigada pela visita! 💜**
+
+</div>
