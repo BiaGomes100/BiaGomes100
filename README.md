@@ -5,7 +5,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&height=70&lines=Ol%C3%A1!+Eu+sou+a+Bianca+%F0%9F%92%9C;Analista+de+Sistemas+J%C3%BAnior;Desenvolvedora+.NET;Sempre+aprendendo+algo+novo!" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&height=70&lines=Ol%C3%A1!+Eu+sou+a+Bianca+%F0%9F%92%9C" />
 
 </div>
 
