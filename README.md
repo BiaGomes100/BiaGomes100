@@ -32,7 +32,6 @@ Apaixonada por tecnologia, estou sempre aprendendo sobre cloud computing, arquit
 </div>
 
 **Outras tecnologias:**
-- ASP.NET e .NET Core
 - Azure DevOps e Pipelines
 - AWS
 - Kibana
