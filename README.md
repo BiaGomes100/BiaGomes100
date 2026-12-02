@@ -5,15 +5,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&height=70&lines=Ol%C3%A1!+Eu+sou+a+Bianca+%F0%9F%92%9C" />
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Bianca's GitHub stats](https://github-stats-extended.vercel.app/api?username=BiaGomes100&show_icons=true&hide=contribs,prs&theme=synthwave)
-
-</div>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&height=70&lines=Ol%C3%A1!+Eu+sou+a+Bianca!" />
 
 </div>
 
@@ -27,28 +19,26 @@ Atuo com sustentação e evolução de sistemas, principalmente com .NET, sistem
 
 Apaixonada por tecnologia, estou sempre aprendendo sobre cloud computing, arquitetura de software e inteligência artificial. 🚀
 
-
-![BiaGomes100's GitHub stats](https://github-readme-stats.vercel.app/api?username=BiaGomes100)
-
-
-
 ## 💻 Tecnologias e ferramentas
 
 <div align="center">
 
 <img height="55" src="https://skillicons.dev/icons?i=cs,dotnet,python,java,js,html,css,react" />
 
-<br><br>
+<img height="55" src="https://skillicons.dev/icons?i=oracle,azure,aws,docker,git,github,vscode,visualstudio," />
 
-<img height="55" src="https://skillicons.dev/icons?i=oracle,postgres,azure,aws,docker,git,github,vscode,visualstudio" />
+---------
+<div align="center">
+<a href="https://github.com/BiaGomes100">
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=BiaGomes100&show_icons=true&hide=contribs,prs&theme=synthwave"/>
+</a>
 
+<a href="https://github.com/BiaGomes100">
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BiaGomes100&layout=compact&theme=synthwave"/>
+</a>
 </div>
 
-**Outras tecnologias:**
-- Azure DevOps e Pipelines
-- AWS
-- Kibana
-- Oracle SQL
+</div>
 
 ## 📫 Vamos nos conectar?
 
