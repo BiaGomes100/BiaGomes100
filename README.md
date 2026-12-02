@@ -19,6 +19,11 @@ Atuo com sustentação e evolução de sistemas, principalmente com .NET, sistem
 
 Apaixonada por tecnologia, estou sempre aprendendo sobre cloud computing, arquitetura de software e inteligência artificial. 🚀
 
+
+![BiaGomes100's GitHub stats](https://github-readme-stats.vercel.app/api?username=BiaGomes100)
+
+
+
 ## 💻 Tecnologias e ferramentas
 
 <div align="center">
