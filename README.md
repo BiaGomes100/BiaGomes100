@@ -7,6 +7,12 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&height=70&lines=Ol%C3%A1!+Eu+sou+a+Bianca+%F0%9F%92%9C" />
 
+<div align="center">
+
+![Bianca's GitHub stats](https://github-readme-stats.vercel.app/api?username=BiaGomes100&show_icons=true&hide=contribs,prs&theme=synthwave)
+
+</div>
+
 </div>
 
 ---
